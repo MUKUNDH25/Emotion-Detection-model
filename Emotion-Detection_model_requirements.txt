@@ -1,0 +1,5 @@
+openai-whisper
+tensorflow
+scikit-learn
+matplotlib
+numpy
